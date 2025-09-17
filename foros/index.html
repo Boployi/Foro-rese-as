@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foro de Películas y Series</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- 🔍 Barra de búsqueda y perfil -->
+    <header>
+        <input type="text" id="search-bar" placeholder="Buscar (nombres)">
+        <div class="perfil">
+            <img src="img/perfil.png" alt="Perfil">
+        </div>
+    </header>
+
+    <main>
+        <!-- 📌 Lado izquierdo: recomendaciones y foros -->
+        <section class="contenido-principal">
+            <div class="recomendaciones">
+                <h2>Recomendaciones de cada mes</h2>
+                <div id="lista-recomendaciones">
+                    <!-- Aquí van las recomendaciones dinámicas -->
+                </div>
+            </div>
+
+            <div class="foros">
+                <h2>Foros</h2>
+                <div id="lista-foros">
+                    <!-- Aquí van los temas de foros -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 🎯 Lado derecho: buscador por géneros y filtros -->
+        <aside class="buscador-etiquetas">
+            <h2>Géneros</h2>
+            <ul>
+                <li>Acción</li>
+                <li>Comedia</li>
+                <li>Drama</li>
+                <li>Terror</li>
+                <li>Romance</li>
+                <!-- más géneros -->
+            </ul>
+
+            <div class="filtros">
+                <button>Películas</button>
+                <button>Series</button>
+                <button>Popular</button>
+                <button>Score</button>
+            </div>
+
+            <input type="text" id="search-tags" placeholder="Buscar por etiquetas">
+            <div id="tags-seleccionadas"></div>
+        </aside>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
